@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "984726150392",
+    "project_id": "mi-app-nativescript-mod4",
+    "storage_bucket": "https://appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984726150392:android:7f8a9b0c1d2e3f4a5b6c7d",
+        "android_client_info": {
+          "package_name": "org.nativescript.proyectomodulo4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-MiClavePersonalizadaFirebaseMod4_9X8Y7Z"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
