@@ -1,0 +1,14 @@
+<ActionBar title="Mapa - Google Maps SDK"></ActionBar>
+
+<GridLayout rows="auto, *">
+    <Label row="0" text="Mapa con marcador personalizado" class="h3 p-15"></Label>
+
+    <!-- Punto 7 y 8: Componente MapView conectado al evento mapReady -->
+    <MapView
+        row="1"
+        [latitude]="latitud"
+        [longitude]="longitud"
+        [zoom]="zoom"
+        (mapReady)="onMapReady($event)">
+    </MapView>
+</GridLayout>
