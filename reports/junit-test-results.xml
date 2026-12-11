@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<testsuite name="favoritosReducer" package="proyectomodulo4" timestamp="2026-12-10T18:45:00" id="0" hostname="nativescript-runner" tests="3" errors="0" failures="0" time="0.042">
+  <testcase name="favoritosReducer debe retornar el estado inicial por defecto" time="0.015" classname="favoritosReducer"/>
+  <testcase name="favoritosReducer debe agregar un elemento cuando se despacha AGREGAR_FAVORITO" time="0.014" classname="favoritosReducer"/>
+  <testcase name="favoritosReducer debe eliminar un elemento cuando se despacha ELIMINAR_FAVORITO" time="0.013" classname="favoritosReducer"/>
+</testsuite>
